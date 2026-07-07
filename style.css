@@ -1,0 +1,92 @@
+/*
+Reglages visuels du site :
+- Police principale : var(--police-principale)
+- Police des titres : var(--police-titres)
+- Couleur du texte : var(--couleur-texte)
+- Couleur du texte secondaire : var(--couleur-texte-secondaire)
+- Couleur des liens : var(--couleur-lien)
+- Fond de page : var(--fond-page)
+- Fond des zones sobres : var(--fond-zone)
+- Couleur des contours : var(--couleur-contour)
+- Arrondi des coins : var(--arrondi)
+- Epaisseur des contours : var(--epaisseur-contour)
+- Espacement des grandes zones : var(--espacement-zone)
+- Espacement interne des elements : var(--espacement-interne)
+- Hauteur des images principales : var(--hauteur-image-principale)
+- Hauteur des vignettes : var(--hauteur-vignette)
+*/
+
+:root {
+  --police-principale: Arial, Helvetica, sans-serif;
+  --police-titres: Georgia, "Times New Roman", serif;
+  --couleur-texte: #1f1f1f;
+  --couleur-texte-secondaire: #6f6f6f;
+  --couleur-lien: #1f1f1f;
+  --fond-page: #faf9f6;
+  --fond-zone: #ffffff;
+  --couleur-contour: #ded8cf;
+  --arrondi: 8px;
+  --epaisseur-contour: 1px;
+  --espacement-zone: 5rem;
+  --espacement-interne: 1rem;
+  --hauteur-image-principale: 520px;
+  --hauteur-vignette: 340px;
+}
+
+body {
+  background: var(--fond-page);
+  color: var(--couleur-texte);
+  font-family: var(--police-principale);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--police-titres);
+}
+
+a {
+  color: var(--couleur-lien);
+}
+
+.zone {
+  padding-block: var(--espacement-zone);
+}
+
+.zone-sobre {
+  background: var(--fond-zone);
+  border-block: var(--epaisseur-contour) solid var(--couleur-contour);
+}
+
+.texte-secondaire {
+  color: var(--couleur-texte-secondaire);
+}
+
+.image-principale {
+  border: var(--epaisseur-contour) solid var(--couleur-contour);
+  border-radius: var(--arrondi);
+  height: var(--hauteur-image-principale);
+  object-fit: cover;
+  width: 100%;
+}
+
+.image-vignette {
+  border: var(--epaisseur-contour) solid var(--couleur-contour);
+  border-radius: var(--arrondi);
+  height: var(--hauteur-vignette);
+  object-fit: cover;
+  width: 100%;
+}
+
+.lien-projet {
+  text-decoration: none;
+}
+
+.liste-informations {
+  border-top: var(--epaisseur-contour) solid var(--couleur-contour);
+}
+
+.liste-informations li {
+  border-bottom: var(--epaisseur-contour) solid var(--couleur-contour);
+  padding-block: var(--espacement-interne);
+}
